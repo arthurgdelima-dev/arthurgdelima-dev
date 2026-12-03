@@ -26,6 +26,8 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Roblox](https://img.shields.io/badge/Roblox_(Luau)-000000?style=flat&logo=roblox&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white)
@@ -85,9 +87,30 @@ Loja online de periféricos e hardware gamer no modelo dropshipping.
 
 ---
 
+### 🛡️ Baixada Tech: análise de risco de segurança (Hackathon Piersec 2026)
+> [Ver o código](https://github.com/arthurgdelima-dev/HACKATHON-PIERSEC-2026) · feito em equipe na Semana de TI da UNISANTA
+
+Recebe a carga de logs que o SIEM (Wazuh) exporta de uma empresa e devolve um relatório de uma tela. Ele mostra a nota de risco de 0 a 100, de onde vem cada risco, quanto dinheiro está em jogo e o que corrigir primeiro.
+
+- 11 regras de correlação que cruzam eventos de fontes diferentes (Windows, Linux, firewall, Office 365, Google Workspace)
+- Cruza as vulnerabilidades com listas oficiais de falhas já exploradas (CISA KEV) e com a chance de exploração (FIRST EPSS)
+- Estima o custo de um incidente e a multa da LGPD, com um simulador "e se eu corrigir só isso?" que recalcula a nota
+- Dados pessoais pseudonimizados na entrada (LGPD) e login com verificação em duas etapas
+- O sistema confere os próprios cálculos por um segundo caminho antes de gerar o relatório; são quase 800 testes automatizados
+
+**Stack:** Python · FastAPI · SQLite · Jinja2 · YAML
+
+<p>
+  <img src="assets/baixada-tech-relatorio.png" alt="Relatório da Baixada Tech: nota de risco 74 de 100, falhas já exploradas, plano de ação e riscos mais graves" width="49%">
+  <img src="assets/baixada-tech-simulador.png" alt="Simulador da Baixada Tech: marcando duas correções, a nota cai de 74 para 51,5" width="49%">
+</p>
+
+<sub>Prints gerados com dados fictícios.</sub>
+
+---
+
 ### Outros projetos
 
-- [Hackathon Piersec 2026](https://github.com/arthurgdelima-dev/HACKATHON-PIERSEC-2026)
 - [PayFlow: simulação de gateway de pagamento](https://github.com/arthurgdelima-dev/PayFlow-Simulacao-de-Gateway)
 - [Exercícios do Beecrowd](https://github.com/arthurgdelima-dev/exerc-cios-beecrowd)
 
