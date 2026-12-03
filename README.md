@@ -25,6 +25,8 @@
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?style=flat&logo=avaloniaui&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
@@ -106,6 +108,21 @@ Recebe a carga de logs que o SIEM (Wazuh) exporta de uma empresa e devolve um re
 </p>
 
 <sub>Prints gerados com dados fictícios.</sub>
+
+---
+
+### 🖱️ Perialls: seus periféricos num lugar só
+> [Ver o código](https://github.com/arthurgdelima-dev/perialls) · [⬇️ Baixar a versão mais recente](https://github.com/arthurgdelima-dev/perialls/releases/latest) · Windows e Linux
+
+App leve que mostra numa tela só os periféricos conectados: bateria, cor do RGB, DPI e Hz do mouse. Ele não substitui os apps das marcas; é uma tela simples para o dia a dia.
+
+- Reconhece qualquer aparelho USB, HID, Bluetooth ou de áudio, usando o que o próprio sistema informa
+- Conversa direto com o hardware: protocolo HID++ da Logitech e protocolo dos mouses ATK/VXE estudado e documentado a partir do driver oficial
+- RGB sincronizado em todos os aparelhos (via OpenRGB) e perfis aplicados com um clique
+- Aparelhos novos entram por arquivos de driver em JSON, sem mudar o código
+- Versões para Windows e Linux geradas automaticamente pelo GitHub Actions, com testes automatizados
+
+**Stack:** C# · .NET 8 · Avalonia · HID/USB · OpenRGB
 
 ---
 
