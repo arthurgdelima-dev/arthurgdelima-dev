@@ -78,6 +78,11 @@ Loja online de periféricos e hardware gamer no modelo dropshipping.
 
 **Stack:** Next.js · TypeScript · Tailwind CSS · Supabase · Mercado Pago
 
+<p>
+  <img src="assets/loja-gamer-catalogo.png" alt="Catálogo da Input Store com filtros por categoria, marca e preço" width="49%">
+  <img src="assets/loja-gamer-produto.png" alt="Página de produto da Input Store com variações de cor e prazo de entrega" width="49%">
+</p>
+
 ---
 
 ### Outros projetos
