@@ -124,6 +124,10 @@ App leve que mostra numa tela só os periféricos conectados: bateria, cor do RG
 
 **Stack:** C# · .NET 8 · Avalonia · HID/USB · OpenRGB
 
+<img src="assets/perialls.png" alt="Tela do Perialls com mouse ATK (DPI e Hz), teclado MonsGeek (cor, efeito, brilho e Hz), headset e controle com bateria" width="420">
+
+<sub>Print com aparelhos de demonstração.</sub>
+
 ---
 
 ### Outros projetos
