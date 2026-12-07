@@ -71,7 +71,7 @@ Jogo no fundo do mar: o jogador mergulha, pesca tubarões com arpão, monta um a
 ---
 
 ### 🎮 Input Store: loja gamer
-> [Ver o código](https://github.com/arthurgdelima-dev/loja-gamer)
+
 
 Loja online de periféricos e hardware gamer no modelo dropshipping.
 
